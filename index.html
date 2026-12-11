@@ -201,6 +201,7 @@
         <label for="roomcode">방 번호 (영문·숫자 4~12자)</label>
         <input id="roomcode" class="code-input" maxlength="12" autocapitalize="characters" placeholder="비우면 자동 생성">
       </div>
+      <div><label for="strat">연결 방식 (모두 같게)</label><select id="strat"><option value="mqtt">A (기본)</option><option value="torrent">B</option><option value="nostr">C</option></select></div>
       <div class="btnrow"><button class="primary" id="createBtn" type="button">방 만들기</button><button class="secondary" id="joinBtn" type="submit">입장하기</button></div>
       <p class="err" id="lobbyMsg" aria-live="polite"></p>
     </form>
