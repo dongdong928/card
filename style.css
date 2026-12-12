@@ -298,3 +298,12 @@ legend{font-weight:700;font-size:12px;letter-spacing:.04em;color:var(--muted);pa
 .burst{position:fixed;z-index:40;pointer-events:none;width:24px;height:24px;border-radius:50%;border:5px solid var(--c);box-shadow:0 0 24px var(--c)}
 .spark{position:fixed;z-index:40;pointer-events:none;width:12px;height:12px;border-radius:50%;background:var(--c);box-shadow:0 0 12px var(--c)}
 @media (max-width:480px){.vsmark{font-size:24px}.arena .seat.me{width:min(70%,230px)}}
+
+.emos{display:flex;gap:6px;flex-wrap:wrap}
+.emo{min-height:0;width:42px;height:38px;padding:0;font-size:20px;border:1px solid var(--line);background:var(--surface2);border-radius:12px}
+.emo:hover{border-color:var(--accent)}
+.emofly{position:fixed;z-index:45;font-size:44px;pointer-events:none;filter:drop-shadow(0 4px 8px rgba(0,0,0,.4))}
+.fxtext{position:fixed;z-index:45;pointer-events:none;font-family:var(--font-display);font-size:26px;white-space:nowrap;color:#fff;text-shadow:0 0 12px currentColor,0 3px 0 rgba(0,0,0,.55)}
+.fx-super{color:#ffcb47}.fx-crit{color:#ff6b6b;font-size:32px}.fx-weak{color:#98a3c7}.fx-miss{color:#fff}.fx-guard{color:#6fb1ff}
+.shieldfx{position:fixed;z-index:40;width:150px;height:150px;border-radius:50%;pointer-events:none;border:6px solid #6fb1ff;background:radial-gradient(circle,rgba(111,177,255,.35),transparent 70%);box-shadow:0 0 36px #6fb1ff}
+.effy{display:block;font-size:11px;color:#ffe28a}.effn{display:block;font-size:11px;opacity:.85}
