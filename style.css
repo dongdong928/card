@@ -276,3 +276,25 @@ legend{font-weight:700;font-size:12px;letter-spacing:.04em;color:var(--muted);pa
 .pbar{height:6px;border-radius:99px;background:var(--line);overflow:hidden}
 .pbar i{display:block;height:100%;background:var(--accent);border-radius:99px;transition:width .25s}
 .foot{color:var(--muted);font-size:12px;text-align:center}
+
+/* 전투 화면 */
+#room.battle .stage{grid-template-areas:"mat" "actions" "log"}
+#room.battle .mat{background-image:radial-gradient(ellipse at 50% 55%,color-mix(in srgb,var(--accent) 22%,transparent),transparent 62%),radial-gradient(var(--matdot) 1px,transparent 1.6px);background-size:auto,20px 20px;padding:18px 12px 22px}
+#room.battle .actions{position:sticky;bottom:10px;z-index:8;box-shadow:0 18px 40px -10px rgba(0,0,0,.55)}
+@media (min-width:900px){#room.battle .stage{grid-template-areas:"mat actions" "mat log"}#room.battle .actions{position:static}}
+.seats.arena{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-start;gap:12px}
+.arena .seat{width:calc(50% - 6px);max-width:190px}
+.arena .seat.me{width:min(62%,230px);max-width:230px}
+.arena .seat.empty{display:none}
+.vsmark{flex:0 0 100%;display:flex;align-items:center;gap:12px;color:var(--gold);font-family:var(--font-display);font-size:30px;line-height:1;letter-spacing:.06em;margin:2px 0}
+.vsmark::before,.vsmark::after{content:"";flex:1;height:2px;background:linear-gradient(90deg,transparent,var(--gold),transparent);opacity:.6}
+.vsmark span{text-shadow:0 0 16px var(--gold)}
+.step2{display:flex;gap:8px;flex-wrap:wrap}
+.step2 span{font-size:12px;font-weight:700;padding:3px 12px;border-radius:99px;border:1px solid var(--line);color:var(--muted)}
+.step2 span.on{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.seat.targetable{animation:tpulse 1.1s ease-in-out infinite}
+@keyframes tpulse{50%{box-shadow:0 0 0 6px color-mix(in srgb,var(--accent) 35%,transparent)}}
+.proj{position:fixed;z-index:40;width:34px;height:34px;border-radius:50%;pointer-events:none;background:radial-gradient(circle,#fff 0,var(--c) 55%,transparent 72%);box-shadow:0 0 26px 10px var(--c)}
+.burst{position:fixed;z-index:40;pointer-events:none;width:24px;height:24px;border-radius:50%;border:5px solid var(--c);box-shadow:0 0 24px var(--c)}
+.spark{position:fixed;z-index:40;pointer-events:none;width:12px;height:12px;border-radius:50%;background:var(--c);box-shadow:0 0 12px var(--c)}
+@media (max-width:480px){.vsmark{font-size:24px}.arena .seat.me{width:min(70%,230px)}}
